@@ -72,26 +72,6 @@ I am a **Computer Engineer** specializing in **Full-Stack Development, Prompt En
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alierenozgenn&show_icons=true&theme=tokyonight&hide_border=true&title_color=00C6FF&icon_color=00C6FF" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alierenozgenn&layout=compact&theme=tokyonight&hide_border=true&title_color=00C6FF" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alierenozgenn&theme=tokyonight&hide_border=true&stroke=00C6FF&ring=00C6FF&fire=00C6FF" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-<p align="center">
-  <img src="https://raw.githubusercontent.com/alierenozgenn/alierenozgenn/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</p>
-
----
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:005CFF&height=120&section=footer" />
 </p>
